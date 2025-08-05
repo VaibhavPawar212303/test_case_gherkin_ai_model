@@ -32,17 +32,6 @@
  1.https://linear.app/clippduk/issue/SCO-311/payment-failure-issue-with-card-transaction
  2.https://linear.app/clippduk/issue/SCO-319/due-amount-of-payments-on-payments-button-is-not-getting-changed
 
-Yesterday mostly working on stripe Ui and checkout process with card details 
-
-today I am working on the user creation flow and validated it with first name and last name fields and then packages with discount code and working of  it's  with multiple events and different combinations 
-
-and I have raised few of the ticket which is in triage and test few as well, basically waiting for ticket 311 to get fixed so I can access the coach portal with new created account 
-
-
-
-
-
-
 
 
 
